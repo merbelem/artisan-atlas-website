@@ -100,16 +100,7 @@
             fetchpriority: fetch_priority_poster
         }}
       {%- endif -%}
-      {{
-        section.settings.video_1
-        | video_tag:
-          poster: nil,
-          autoplay: true,
-          loop: true,
-          controls: false,
-          muted: true,
-          class: 'hero__video'
-      }}
+      {% render 'hero-video', video: section.settings.video_1 %}
     </div>
   {%- endif -%}
 
@@ -145,16 +136,7 @@
             sizes: sizes
         }}
       {%- endif -%}
-      {{
-        section.settings.video_2
-        | video_tag:
-          poster: nil,
-          autoplay: true,
-          loop: true,
-          controls: false,
-          muted: true,
-          class: 'hero__video'
-      }}
+      {% render 'hero-video', video: section.settings.video_2 %}
     </div>
   {%- endif -%}
 

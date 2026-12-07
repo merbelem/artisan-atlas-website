@@ -1,0 +1,25 @@
+# Lints the theme with Shopify's Theme Check on every pull request.
+# Fails on errors only; warnings are listed in the log. Rules: .theme-check.yml.
+# The CLI version is pinned so a new Shopify release can't suddenly fail PRs;
+# bump it deliberately, after running `shopify theme check` locally.
+name: Theme Check
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  theme-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run Theme Check
+        env:
+          SHOPIFY_CLI_NO_ANALYTICS: "1"
+        run: npx --yes @shopify/cli@3.88.0 theme check --fail-level error

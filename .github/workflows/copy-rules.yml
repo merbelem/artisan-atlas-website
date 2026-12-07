@@ -1,0 +1,24 @@
+# Checks the copy stored in the theme against the rules in tests/copy_rules.py
+# (no Paris claims, no partner or village names, ...) on every pull request.
+# Needs no preview or Shopify login: it reads the theme files only.
+# Copy written in Shopify admin is covered by the rendered-page check (tests/run.sh).
+name: Copy rules
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  copy-rules:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check theme copy
+        working-directory: tests
+        run: python -m unittest -v test_copy_source

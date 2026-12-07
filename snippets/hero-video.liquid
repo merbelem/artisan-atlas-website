@@ -1,0 +1,50 @@
+{%- doc -%}
+  Renders a muted, looping, autoplaying hero video.
+  Phones (max-width: 749px) get Shopify's 720p MP4 (about 37% smaller);
+  everything else gets the 1080p MP4.
+
+  Liquid's video.sources only lists the 1080p MP4 and an HLS playlist, but
+  Shopify's CDN also serves 720p and 480p MP4s under the same name with a
+  different quality tag. If the 720p URL ever fails, the browser falls
+  through to the next <source> (1080p), so the video still plays.
+
+  @param {object} video - A video object (e.g. section.settings.video_1)
+{%- enddoc -%}
+{%- liquid
+  assign mp4_source = null
+  for source in video.sources
+    if source.mime_type == 'video/mp4'
+      if mp4_source == null or source.height > mp4_source.height
+        assign mp4_source = source
+      endif
+    endif
+  endfor
+
+  assign mobile_url = null
+  if mp4_source.url contains 'HD-1080p-7.2Mbps'
+    assign mobile_url = mp4_source.url | replace: 'HD-1080p-7.2Mbps', 'HD-720p-4.5Mbps'
+  endif
+-%}
+{%- if mp4_source -%}
+  <video
+    playsinline
+    autoplay
+    loop
+    muted
+    preload="metadata"
+    class="hero__video"
+    {% if video.alt != blank %}
+      aria-label="{{ video.alt | escape }}"
+    {% endif %}
+  >
+    {%- # Video URLs come from Shopify's video CDN, not theme assets. -%}
+    {%- # theme-check-disable RemoteAsset -%}
+    {%- if mobile_url -%}
+      <source src="{{ mobile_url }}" type="video/mp4" media="(max-width: 749px)">
+    {%- endif -%}
+    <source src="{{ mp4_source.url }}" type="video/mp4">
+    {%- # theme-check-enable RemoteAsset -%}
+  </video>
+{%- else -%}
+  {{ video | video_tag: poster: nil, autoplay: true, loop: true, controls: false, muted: true, class: 'hero__video' }}
+{%- endif -%}
