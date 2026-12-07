@@ -155,7 +155,7 @@
         "button_label": "Start a conversation",
         "button_link": "#contact-us",
         "button_style": "button",
-        "image": "shopify://shop_images/Macrina_polishing_V2.png",
+        "image": "shopify://shop_images/Potter_polishing_V2.png",
         "shape": "arch",
         "image_side": "right",
         "media_width": "medium",
@@ -356,7 +356,7 @@
         "place_3": {
           "type": "_aa-shaped-image",
           "settings": {
-            "image": "shopify://shop_images/Isabel_at_Loom_Light.png",
+            "image": "shopify://shop_images/Pedal_Loom.png",
             "shape": "short-arch-bowl",
             "caption": "Wool on the pedal loom",
             "place": "Oaxaca, Mexico",
