@@ -197,7 +197,7 @@
         "button_label": "How we work",
         "button_link": "#how-we-work",
         "button_style": "button-secondary",
-        "image": "shopify://shop_images/Wide_shot_Weaver_and_MB.png",
+        "image": "shopify://shop_images/Wide_shot_Weaver_and_Founder.png",
         "shape": "arch",
         "image_side": "right",
         "media_width": "medium",
@@ -327,12 +327,12 @@
     "aa_values": {
       "type": "aa-list",
       "blocks": {
-        "value_1": {
+        "value_4": {
           "type": "_aa-list-item",
           "settings": {
             "kicker": "",
-            "title": "Care",
-            "text": "<p>Timelines and prices are agreed with the makers, and follow the rhythm of hand work, drying, firing and the seasons.</p>",
+            "title": "Craft",
+            "text": "<p>Local, natural materials: clay from the hills above the village, wool naturally dyed with local plants.</p>",
             "link_label": "",
             "link_url": ""
           },
@@ -349,12 +349,12 @@
           },
           "blocks": {}
         },
-        "value_4": {
+        "value_1": {
           "type": "_aa-list-item",
           "settings": {
             "kicker": "",
-            "title": "Craft",
-            "text": "<p>Local, natural materials: clay from the hills above the village, wool naturally dyed with local plants.</p>",
+            "title": "Care",
+            "text": "<p>Timelines and prices are agreed with the makers, and follow the rhythm of hand work, drying, firing and the seasons.</p>",
             "link_label": "",
             "link_url": ""
           },
