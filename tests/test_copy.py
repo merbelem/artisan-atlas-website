@@ -24,6 +24,8 @@ BANNED = {
     r"barro rojo": "No partner group names until contracts are signed.",
     r"artesan[ií]as del valle": "No workshop names until contracts are signed.",
     r"\bisabel\b": "The weaver appears in photos, but never by name.",
+    r"tlapazola|san marcos": "No village names: say Oaxaca, Mexico, or 'a village in Oaxaca'.",
+    r"teotitl[aá]n|del valle": "No village names: say Oaxaca, Mexico, or 'a village in Oaxaca'.",
 }
 
 

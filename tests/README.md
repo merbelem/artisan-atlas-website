@@ -20,7 +20,7 @@ and Shopify rate-limits repeated requests. Each page is fetched once per run.
 |---|---|
 | `test_pages.py` | Key pages return 200 and show no Liquid errors. |
 | `test_hero_video.py` | Hero videos offer phones the 720p file first, then 1080p; both files exist and 720p is smaller. |
-| `test_copy.py` | No claims or names we've agreed not to publish (Paris, open-air firing, partner names, …). |
+| `test_copy.py` | No claims or names we've agreed not to publish (Paris, open-air firing, partner and village names, …). |
 
 Theme Check (Shopify's linter) runs separately, locally with `shopify theme check`
 and on every pull request (`.github/workflows/theme-check.yml`, rules in `.theme-check.yml`).

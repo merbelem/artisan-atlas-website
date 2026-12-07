@@ -151,7 +151,7 @@
         "heading": "A women's collective in red clay, a family workshop in wool",
         "heading_size": "h2",
         "heading_level": "auto",
-        "body": "<p>Artisan Atlas works directly with the people who make each piece. In Oaxaca we begin with two groups: a women's pottery collective in San Marcos Tlapazola, and a family weaving workshop in Teotitlán del Valle.</p><p>Their technique, their pace and their knowledge shape everything we develop together.</p>",
+        "body": "<p>Artisan Atlas works directly with the people who make each piece. In Oaxaca, Mexico, we begin with two groups, each in its own village: a women's pottery collective, and a family weaving workshop.</p><p>Their technique, their pace and their knowledge shape everything we develop together.</p>",
         "button_label": "",
         "button_link": "",
         "button_style": "button-secondary",
@@ -160,7 +160,7 @@
         "image_side": "right",
         "media_width": "medium",
         "caption": "Pedal Loom",
-        "place": "Teotitlán del Valle",
+        "place": "Oaxaca, Mexico",
         "motif": "none",
         "motif_position": "top-left",
         "color_scheme": "scheme-1",
@@ -173,7 +173,7 @@
     "clay": {
       "type": "aa-text-media",
       "settings": {
-        "eyebrow": "The potters · San Marcos Tlapazola",
+        "eyebrow": "The potters · Oaxaca, Mexico",
         "heading": "Women shaping red clay entirely by hand",
         "heading_size": "h2",
         "heading_level": "auto",
@@ -186,7 +186,7 @@
         "image_side": "left",
         "media_width": "medium",
         "caption": "Red clay, shaped by hand",
-        "place": "San Marcos Tlapazola",
+        "place": "Oaxaca, Mexico",
         "motif": "none",
         "motif_position": "top-left",
         "color_scheme": "scheme-1",
@@ -284,7 +284,7 @@
     "wool": {
       "type": "aa-text-media",
       "settings": {
-        "eyebrow": "The weavers · Teotitlán del Valle",
+        "eyebrow": "The weavers · Oaxaca, Mexico",
         "heading": "A family weaving workshop at the pedal loom",
         "heading_size": "h2",
         "heading_level": "auto",
@@ -297,7 +297,7 @@
         "image_side": "right",
         "media_width": "medium",
         "caption": "At the pedal loom",
-        "place": "Teotitlán del Valle",
+        "place": "Oaxaca, Mexico",
         "motif": "none",
         "motif_position": "top-left",
         "color_scheme": "scheme-6569cff2-6bc6-4188-a473-bae0a44e6ac5",
@@ -332,7 +332,7 @@
         "piece_1": {
           "type": "_aa-list-item",
           "settings": {
-            "kicker": "With the potters of San Marcos Tlapazola",
+            "kicker": "With the potters in Oaxaca",
             "title": "Tierra Collection",
             "text": "<p>Red clay tableware: large and medium plates, soup and pasta bowls, and a cup. Shaped by hand without molds.</p><p>Prototypes are being made now.</p>",
             "link_label": "",
@@ -343,7 +343,7 @@
         "piece_2": {
           "type": "_aa-list-item",
           "settings": {
-            "kicker": "With the weavers of Teotitlán del Valle",
+            "kicker": "With the weavers in Oaxaca",
             "title": "Wool rugs",
             "text": "<p>Organically shaped rugs, hand-woven wool on a cotton warp and naturally dyed, designed together with the workshop.</p><p>In design.</p>",
             "link_label": "",
