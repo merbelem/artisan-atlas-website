@@ -37,10 +37,13 @@
       aria-label="{{ video.alt | escape }}"
     {% endif %}
   >
+    {%- # Video URLs come from Shopify's video CDN, not theme assets. -%}
+    {%- # theme-check-disable RemoteAsset -%}
     {%- if mobile_url -%}
       <source src="{{ mobile_url }}" type="video/mp4" media="(max-width: 749px)">
     {%- endif -%}
     <source src="{{ mp4_source.url }}" type="video/mp4">
+    {%- # theme-check-enable RemoteAsset -%}
   </video>
 {%- else -%}
   {{ video | video_tag: poster: nil, autoplay: true, loop: true, controls: false, muted: true, class: 'hero__video' }}

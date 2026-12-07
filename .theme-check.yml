@@ -1,0 +1,26 @@
+# Theme Check configuration: https://shopify.dev/docs/storefronts/themes/tools/theme-check
+# Runs locally with `shopify theme check` and on every pull request
+# (.github/workflows/theme-check.yml). Pull requests fail on errors only.
+
+extends: theme-check:recommended
+
+ignore:
+  - tests/*
+  - .github/*
+
+# The store is English-only. Custom copy is added to en.default.json and not
+# translated into the 30 other locale files that ship with Atelier.
+MatchingTranslations:
+  enabled: false
+
+# Broken upstream as of 2026-12-07: Theme Check can't parse Shopify's own
+# remote schema (theme_block_entry.json, "Parse error at offset 3"), so every
+# section fails. Re-enable when `shopify theme check` stops reporting it.
+ValidSchema:
+  enabled: false
+
+# Atelier's own header renders the same static block three times as
+# variants (desktop, mobile, navigation bar) with one id, by design.
+UniqueStaticBlockId:
+  ignore:
+    - sections/header.liquid
