@@ -1,0 +1,3 @@
+# Shopify CLI only (theme dev / theme push). The GitHub sync ignores this file.
+# Short-lived temporary files that OneDrive sync creates beside edited files.
+/\.fetch$/
